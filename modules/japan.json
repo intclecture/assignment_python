@@ -1,0 +1,150 @@
+{'data': {'objects': [
+            {'names': {'alternates': ['Nippon', 'Nihon'
+                    ], 'common': 'Japan', 'native': {'jpn': {'common': '日本', 'official': '日本'
+                        }
+                    }, 'official': 'Japan', 'translations': {'ara': {'common': 'اليابان', 'official': 'اليابان'
+                        }, 'bre': {'common': 'Japan', 'official': 'Japan'
+                        }, 'ces': {'common': 'Japonsko', 'official': 'Japonsko'
+                        }, 'cym': {'common': 'Japan', 'official': 'Japan'
+                        }, 'deu': {'common': 'Japan', 'official': 'Japan'
+                        }, 'est': {'common': 'Jaapan', 'official': 'Jaapan'
+                        }, 'fas': {'common': 'ژاپن', 'official': 'ژاپن'
+                        }, 'fin': {'common': 'Japani', 'official': 'Japani'
+                        }, 'fra': {'common': 'Japon', 'official': 'Japon'
+                        }, 'hrv': {'common': 'Japan', 'official': 'Japan'
+                        }, 'hun': {'common': 'Japán', 'official': 'Japán'
+                        }, 'ind': {'common': 'Jepang', 'official': 'Jepang'
+                        }, 'ita': {'common': 'Giappone', 'official': 'Giappone'
+                        }, 'jpn': {'common': '日本', 'official': '日本'
+                        }, 'kor': {'common': '일본', 'official': '일본국'
+                        }, 'nld': {'common': 'Japan', 'official': 'Japan'
+                        }, 'pol': {'common': 'Japonia', 'official': 'Japonia'
+                        }, 'por': {'common': 'Japão', 'official': 'Japão'
+                        }, 'rus': {'common': 'Япония', 'official': 'Япония'
+                        }, 'slk': {'common': 'Japonsko', 'official': 'Japonsko'
+                        }, 'spa': {'common': 'Japón', 'official': 'Japón'
+                        }, 'srp': {'common': 'Јапан', 'official': 'Јапан'
+                        }, 'swe': {'common': 'Japan', 'official': 'Japan'
+                        }, 'tur': {'common': 'Japonya', 'official': 'Japonya'
+                        }, 'urd': {'common': 'جاپان', 'official': 'جاپان'
+                        }, 'zho': {'common': '日本', 'official': '日本国'
+                        }
+                    }
+                }, 'codes': {'alpha_2': 'JP', 'alpha_3': 'JPN', 'ccn3': '392', 'cioc': 'JPN', 'fifa': 'JPN', 'fips': 'JA', 'gec': 'JA'
+                }, 'capitals': [
+                    {'attributes': {'administrative': False, 'constitutional': False, 'executive': False, 'judicial': False, 'legislative': False, 'primary': True
+                        }, 'coordinates': {'lat': 35.68, 'lng': 139.75
+                        }, 'name': 'Tokyo'
+                    }
+                ], 'flag': {'colors': {'dominant': '#fcfbf7', 'palette': [
+                            {'hex': '#fcfbf7', 'proportion': 0.7996802192782092
+                            },
+                            {'hex': '#c2043b', 'proportion': 0.18684330744632252
+                            },
+                            {'hex': '#fefafc', 'proportion': 0.002512562814070352
+                            },
+                            {'hex': '#f6dddf', 'proportion': 0.01027866605756053
+                            },
+                            {'hex': '#f7fdfd', 'proportion': 0.00022841480127912289
+                            },
+                            {'hex': '#e38da0', 'proportion': 0.00022841480127912289
+                            },
+                            {'hex': '#de7f95', 'proportion': 0.00022841480127912289
+                            },
+                            {'hex': '#c7d9b7', 'proportion': 0
+                            }
+                        ], 'prominent': '#fcfbf7', 'swatches': {'dark_muted': None, 'dark_vibrant': None, 'light_muted': '#c7d9b7', 'light_vibrant': '#e38da0', 'muted': '#de7f95', 'vibrant': '#c2043b'
+                        }
+                    }, 'description': 'The flag of Japan features a crimson-red circle at the center of a white field.', 'emoji': '🇯🇵', 'html_entity': '&#127471;&#127477;', 'unicode': 'U+1F1EF U+1F1F5', 'url_png': 'https: \/\/flags.restcountries.com/v5/w640/jp.png', 'url_svg': 'https:\/\/flags.restcountries.com/v5/svg/jp.svg'
+                }, 'region': 'Asia', 'subregion': 'Eastern Asia', 'area': {'kilometers': 377930, 'miles': 145919.5
+                }, 'assets': [], 'borders': [], 'calling_codes': ['81'
+                ], 'cars': {'driving_side': 'left', 'signs': ['J'
+                    ]
+                }, 'classification': {'dependency': False, 'dependency_type': '', 'disputed': False, 'iso_status': 'official', 'sovereign': True, 'un_member': True, 'un_observer': False
+                }, 'continents': ['Asia'
+                ], 'coordinates': {'lat': 36, 'lng': 138
+                }, 'currencies': [
+                    {'code': 'JPY', 'name': 'Japanese yen', 'symbol': '¥'
+                    }
+                ], 'date': {'academic_year_start': {'day': 1, 'month': 4
+                    }, 'fiscal_year_start': {'corporate': {'basis': 'default', 'day': 1, 'month': 4
+                        }, 'government': {'day': 1, 'month': 4
+                        }, 'personal': {'day': 1, 'month': 1
+                        }
+                    }, 'start_of_week': 'monday'
+                }, 'demonyms': {'eng': {'f': 'Japanese', 'm': 'Japanese'
+                    }, 'fra': {'f': 'Japonaise', 'm': 'Japonais'
+                    }
+                }, 'descriptions': {'long': 'Japan is a constitutional monarchy with Tokyo as its capital and Japanese as its national language. The yen is the currency, and vehicles, machinery, electronic components and industrial robots make it a leading export economy.', 'short': 'Japan is an East Asian island country of four main islands and thousands of smaller ones.'
+                }, 'economy': {'gini_coefficient': {'2016': 31.8, '2017': 31.8, '2018': 32.9, '2019': 33, '2020': 32.3
+                    }
+                }, 'government_type': 'Unitary parliamentary constitutional monarchy', 'landlocked': False, 'languages': [
+                    {'bcp47': 'ja', 'iso639_1': 'ja', 'iso639_2b': 'jpn', 'iso639_2t': 'jpn', 'iso639_3': 'jpn', 'name': 'Japanese', 'native_name': '日本語'
+                    }
+                ], 'leaders': [
+                    {'message': 'data.leaders is only available on paid plans. Go to https:\/\/restcountries.com/plans to make updates to your account.', 'sample': 'https:\/\/files-03.restcountries.com/countries.00/sample.leaders.json'
+                    }
+                ], 'links': {'google_maps': 'https:\/\/goo.gl/maps/NGTLSCSrA8bMrvnX9', 'official': 'https:\/\/www.kantei.go.jp', 'open_street_maps': 'https:\/\/www.openstreetmap.org/relation/382313', 'wikipedia': 'https:\/\/en.wikipedia.org/wiki/Japan'
+                }, 'memberships': {'african_union': False, 'arab_league': False, 'asean': False, 'brics': False, 'commonwealth': False, 'eu': False, 'eurozone': False, 'g20': True, 'g7': True, 'nato': False, 'oecd': True, 'opec': False, 'schengen': False, 'un': True
+                }, 'number_format': {'decimal_separator': '.', 'thousands_separator': ','
+                }, 'parent': {'alpha_2': '', 'alpha_3': ''
+                }, 'population': 122430000, 'postal_code': {'format': '###-####', 'regex': '^(\\d{
+                        7
+                    })$'
+                }, 'timezones': ['UTC+09: 00'
+                ], 'tlds': ['.jp', '.みんな'
+                ], 'units': {'measurement_system': 'metric', 'temperature_scale': 'Celsius'
+                }, 'uuid': '5036bf90-2c9a-4ee0-9697-ec05fbee2850', '_match': [
+                    {'path': 'currencies[
+                            0
+                        ].name', 'value': 'Japanese yen'
+                    },
+                    {'path': 'demonyms.eng.m', 'value': 'Japanese'
+                    },
+                    {'path': 'demonyms.eng.f', 'value': 'Japanese'
+                    },
+                    {'path': 'flag.description', 'value': 'The flag of Japan features a crimson-red circle at the center of a white field.'
+                    },
+                    {'path': 'languages[
+                            0
+                        ].name', 'value': 'Japanese'
+                    },
+                    {'path': 'names.common', 'value': 'Japan'
+                    },
+                    {'path': 'names.official', 'value': 'Japan'
+                    },
+                    {'path': 'names.translations.bre.common', 'value': 'Japan'
+                    },
+                    {'path': 'names.translations.bre.official', 'value': 'Japan'
+                    },
+                    {'path': 'names.translations.cym.common', 'value': 'Japan'
+                    },
+                    {'path': 'names.translations.cym.official', 'value': 'Japan'
+                    },
+                    {'path': 'names.translations.deu.common', 'value': 'Japan'
+                    },
+                    {'path': 'names.translations.deu.official', 'value': 'Japan'
+                    },
+                    {'path': 'names.translations.fin.common', 'value': 'Japani'
+                    },
+                    {'path': 'names.translations.fin.official', 'value': 'Japani'
+                    },
+                    {'path': 'names.translations.hrv.common', 'value': 'Japan'
+                    },
+                    {'path': 'names.translations.hrv.official', 'value': 'Japan'
+                    },
+                    {'path': 'names.translations.nld.common', 'value': 'Japan'
+                    },
+                    {'path': 'names.translations.nld.official', 'value': 'Japan'
+                    },
+                    {'path': 'names.translations.swe.common', 'value': 'Japan'
+                    },
+                    {'path': 'names.translations.swe.official', 'value': 'Japan'
+                    }
+                ], '_meta': {'lastUpdatedTimestamp': 1795198343
+                }
+            }
+        ], 'meta': {'total': 1, 'count': 1, 'limit': 25, 'offset': 0, 'more': False, 'request_id': '4782b001-d289-4988-b0ee-944aab6fb378', 'duration': 76
+        }
+    }
+}
